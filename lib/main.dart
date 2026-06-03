@@ -18,8 +18,8 @@ class MyApp extends StatelessWidget {
       theme: ThemeData(colorScheme: ColorScheme.fromSeed(seedColor: Colors.blue),
         appBarTheme: AppBarTheme(backgroundColor: Colors.blueGrey, foregroundColor: Colors.white, elevation: 2.0,),
         fontFamily: 'Roboto',
-        filledButtonTheme: FilledButtonThemeData(
-          style: FilledButton.styleFrom(
+        elevatedButtonTheme: ElevatedButtonThemeData(
+          style: ElevatedButton.styleFrom(
             backgroundColor: Colors.blueGrey,
             foregroundColor: Colors.white,
             padding: EdgeInsets.symmetric(vertical: 10),
@@ -29,7 +29,7 @@ class MyApp extends StatelessWidget {
           ),
         ),
       ),
-      home: const Dashboard(),
+      home: Dashboard(),
     );
   }
 }
